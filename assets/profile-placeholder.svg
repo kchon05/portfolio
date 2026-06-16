@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A simple professional portrait placeholder for the portfolio owner.</desc>
+  <rect width="640" height="800" fill="#e9f1f4"/>
+  <path d="M0 590c95-62 186-88 272-78 132 15 211-63 368-42v330H0z" fill="#146c63"/>
+  <circle cx="320" cy="270" r="128" fill="#f3b35b"/>
+  <path d="M208 660c21-116 82-174 112-174s91 58 112 174z" fill="#18212f"/>
+  <circle cx="274" cy="264" r="12" fill="#18212f"/>
+  <circle cx="366" cy="264" r="12" fill="#18212f"/>
+  <path d="M278 333c28 24 56 24 84 0" fill="none" stroke="#18212f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M215 246c34-92 114-124 226-96 22 34 26 75 12 123-60-25-124-37-238-27z" fill="#4776c5"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" role="img" aria-labelledby="title desc">
+  <title id="title">Sales dashboard preview</title>
+  <desc id="desc">A stylized dashboard with bars, lines, and metric panels.</desc>
+  <rect width="900" height="506" fill="#f7fafc"/>
+  <rect x="52" y="58" width="214" height="102" rx="8" fill="#146c63"/>
+  <rect x="296" y="58" width="214" height="102" rx="8" fill="#4776c5"/>
+  <rect x="540" y="58" width="214" height="102" rx="8" fill="#d45d79"/>
+  <rect x="52" y="204" width="388" height="230" rx="8" fill="#ffffff" stroke="#d9e1ea" stroke-width="3"/>
+  <rect x="488" y="204" width="360" height="230" rx="8" fill="#ffffff" stroke="#d9e1ea" stroke-width="3"/>
+  <path d="M88 378h316" stroke="#d9e1ea" stroke-width="3"/>
+  <rect x="112" y="306" width="34" height="72" fill="#f3b35b"/>
+  <rect x="176" y="268" width="34" height="110" fill="#146c63"/>
+  <rect x="240" y="238" width="34" height="140" fill="#4776c5"/>
+  <rect x="304" y="286" width="34" height="92" fill="#d45d79"/>
+  <path d="M532 350c48-86 96-96 144-31s91 32 134-48" fill="none" stroke="#146c63" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#ffffff" opacity=".9">
+    <rect x="82" y="88" width="74" height="12" rx="6"/>
+    <rect x="82" y="116" width="126" height="18" rx="9"/>
+    <rect x="326" y="88" width="74" height="12" rx="6"/>
+    <rect x="326" y="116" width="126" height="18" rx="9"/>
+    <rect x="570" y="88" width="74" height="12" rx="6"/>
+    <rect x="570" y="116" width="126" height="18" rx="9"/>
+  </g>
+</svg>
