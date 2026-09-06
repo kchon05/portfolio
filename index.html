@@ -14,14 +14,12 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Go to top">
-        <!-- <span class="brand-mark">KC</span> -->
-         <img src="assets/Logo2.svg" alt="Logo of KC"/>
         <span>
           <strong>Kaylie Chon</strong>
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
+        <a href="projects/index.html">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#resume">Resume</a>
       </nav>
@@ -31,28 +29,41 @@
       <section class="intro" aria-labelledby="about-title">
         <div class="intro-copy">
           <p class="eyebrow">Data  • People • Impact</p>
-          <h1 id="about-title">Turning messy data into decisions people can use.</h1>
+          <h1 id="about-title" class="sr-only">Hi! I'm Kaylie.</h1>
+          <figure class="greeting-card" aria-hidden="true">
+            <img src="assets/greeting.png" alt="">
+          </figure>
+
           <p class="about-text">
-            I am a student building practical experience in data analytics, statistics, and machine learning.
-            I am interested in roles where I can use Python, SQL, and visualization tools to solve business and product problems.
-            This portfolio highlights projects that show how I clean data, build models, communicate insights, and turn analysis into clear recommendations.
+            I'm an Informatics: Data Science student at the University of Washington based in Seattle with cross-functional 
+            experiences in healthcare research and data governance. I bring a detail-oriented approach to bridging people 
+            and technology through data analysis, focusing on producing actionable insights.
           </p>
           <div class="action-row" aria-label="Profile links">
             <a class="button primary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
             <a class="button" href="https://github.com/kchon05" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button" href="#projects">View projects</a>
           </div>
         </div>
-        <figure class="profile-card">
-          <img src="assets/profile-placeholder.svg" alt="Portrait placeholder for Kaylie Chon">
-          <figcaption>Replace this image with a professional headshot.</figcaption>
-        </figure>
+        <button class="profile-card flip-card" type="button" aria-label="Flip headshot card to read fun facts">
+          <span class="flip-card-inner">
+            <span class="flip-card-face flip-card-front">
+              <img src="assets/headshot.jpg" alt="Headshot for Kaylie Chon">
+            </span>
+            <span class="flip-card-face flip-card-back">
+              <span class="fun-facts-title">Get To Know Me!</span>
+              <span class="fun-facts-list">
+                <span><strong>Favorite Hobby:</strong> Crocheting</span>
+                <span><strong>Current TV Show:</strong> Modern Family</span>
+                <span><strong>Favorite Desk Items:</strong> Calligraphy Pen Collection</span>
+              </span>
+            </span>
+          </span>
+        </button>
       </section>
 
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2 id="projects-title">Projects</h2>
+          <h2 id="projects-title">Featured Projects</h2>
         </div>
         <div class="project-grid">
           <article class="project-card">
@@ -69,7 +80,7 @@
                 <li>Excel</li>
                 <li>Data cleaning</li>
               </ul>
-              <a href="projects/sales-dashboard.html" target="_blank" rel="noreferrer" aria-label="View Sales Performance Dashboard project details">Project details</a>
+              <a href="projects/sales-dashboard.html" aria-label="View Sales Performance Dashboard project details">Project details</a>
             </div>
           </article>
 
@@ -87,7 +98,7 @@
                 <li>scikit-learn</li>
                 <li>Matplotlib</li>
               </ul>
-              <a href="projects/customer-churn.html" target="_blank" rel="noreferrer" aria-label="View Customer Churn Prediction project details">Project details</a>
+              <a href="projects/customer-churn.html" aria-label="View Customer Churn Prediction project details">Project details</a>
             </div>
           </article>
 
@@ -105,22 +116,18 @@
                 <li>Pandas</li>
                 <li>Seaborn</li>
               </ul>
-              <a href="projects/sentiment-analysis.html" target="_blank" rel="noreferrer" aria-label="View Product Review Sentiment Analysis project details">Project details</a>
+              <a href="projects/sentiment-analysis.html" aria-label="View Product Review Sentiment Analysis project details">Project details</a>
             </div>
           </article>
         </div>
       </section>
 
+
       <section class="split-section" id="resume" aria-labelledby="resume-title">
         <div>
-          <p class="eyebrow">One-page PDF</p>
           <h2 id="resume-title">Resume</h2>
-          <p>
-            Keep this linked to the newest version of your resume as you complete projects.
-            Replace the placeholder PDF in the assets folder when your final resume is ready.
-          </p>
         </div>
-        <a class="button primary download" href="assets/resume-placeholder.pdf" download>Download resume</a>
+        <a class="button primary download" href="assets/website_resume_26.pdf" download>Download resume</a>
       </section>
 
       <section class="section" id="skills" aria-labelledby="skills-title">
@@ -128,20 +135,29 @@
           <p class="eyebrow">Toolkit</p>
           <h2 id="skills-title">Skills</h2>
         </div>
-        <ul class="skills-list">
-          <li>Python</li>
-          <li>SQL</li>
-          <li>Pandas</li>
-          <li>NumPy</li>
-          <li>Matplotlib</li>
-          <li>Seaborn</li>
-          <li>scikit-learn</li>
-          <li>Tableau</li>
-          <li>Looker</li>
-          <li>Excel</li>
-          <li>Statistics</li>
-          <li>Data storytelling</li>
-        </ul>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skills-list">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Java</li>
+            <li>R</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul class="skills-list">
+            <li>Figma</li>
+            <li>Workato</li>
+            <li>RStudio</li>
+            <li>Microsoft Suite</li>
+            <li>Salesforce</li>
+            <li>Tableau</li>
+          </ul>
+        </div>
       </section>
     </main>
 
@@ -149,5 +165,13 @@
       <span>© 2026 Kaylie Chon</span>
       <a href="mailto:kayliechon@gmail.com">kayliechon@gmail.com</a>
     </footer>
+
+    <script>
+      document.querySelectorAll(".flip-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          card.classList.toggle("is-flipped");
+        });
+      });
+    </script>
   </body>
 </html>
