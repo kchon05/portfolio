@@ -227,6 +227,7 @@ h3 {
 }
 
 .project-card {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -367,4 +368,56 @@ h3 {
   .site-footer {
     flex-direction: column;
   }
+}
+
+.project-detail {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 72px 0 96px;
+}
+
+.project-detail h1 {
+  max-width: 880px;
+  margin-bottom: 28px;
+}
+
+.back-link {
+  display: inline-flex;
+  margin-bottom: 28px;
+}
+
+.detail-hero {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #eef4f8;
+  box-shadow: 0 12px 36px rgba(24, 33, 47, 0.08);
+}
+
+.detail-section {
+  padding: 42px 0 0;
+}
+
+.detail-section h2 {
+  margin-bottom: 12px;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.detail-section p {
+  max-width: 760px;
+  color: #465469;
+  font-size: 1.06rem;
+}
+
+.project-body a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.project-card:has(.project-body a:hover) {
+  transform: translateY(-2px);
 }
